@@ -1,0 +1,3 @@
+# ~/.gitignore_global ignores *.md on this laptop.
+# This portfolio is markdown, so keep those files here.
+!*.md
